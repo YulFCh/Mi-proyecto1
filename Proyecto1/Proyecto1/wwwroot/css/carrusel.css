@@ -1255,3 +1255,9 @@ body {
         transform: translateY(-16px) !important;
     }
 }
+
+
+#btnMostrarFiltrosMovil {
+    visibility: hidden;
+    opacity: 0;
+}

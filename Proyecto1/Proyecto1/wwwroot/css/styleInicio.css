@@ -2636,6 +2636,6 @@ body:has(#contenedorProductos) .container-xxl {
 
     /* SUBIR UN POCO LAS TARJETAS DE PRODUCTOS */
     .product-gallery {
-        transform: translateY(-40px) !important;
+        transform: translateY(-60px) !important;
     }
 }

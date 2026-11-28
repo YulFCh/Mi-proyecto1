@@ -651,6 +651,19 @@ function iniciarFilaPromocional(
         }
 
     });
+
+    // Mostrar botón de filtros cuando cargue la imagen de la fila 2
+    if (tipoFila === 2) {
+        const botonFiltros = document.getElementById(
+            "btnMostrarFiltrosMovil"
+        );
+
+        if (botonFiltros) {
+            botonFiltros.style.visibility = "visible";
+            botonFiltros.style.opacity = "1";
+        }
+    }
+
 }
 
 
