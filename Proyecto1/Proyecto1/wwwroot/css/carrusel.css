@@ -864,11 +864,12 @@ body {
 }
 
 /* IMAGEN */
+/* IMAGEN — LLENAR TODO EL CONTENEDOR */
 #carruselPromociones .promo-fila-2 .promo-imagen {
     display: block !important;
     width: 100% !important;
     height: 100% !important;
-    object-fit: cover !important;
+    object-fit: fill !important;
     object-position: center !important;
     margin: 0 !important;
     padding: 0 !important;
@@ -1175,7 +1176,7 @@ body {
     #carruselPromociones .promo-fila-1 .promo-imagen {
         width: 100% !important;
         height: 100% !important;
-        object-fit: cover !important;
+        object-fit: fill !important;
         object-position: center !important;
     }
 
