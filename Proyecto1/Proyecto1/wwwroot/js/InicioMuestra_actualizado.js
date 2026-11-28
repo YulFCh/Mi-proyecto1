@@ -877,6 +877,7 @@ function inicializarDeslizamientoMovil(contenedor) {
             imagenOriginal.style.transition = "none";
             imagenOriginal.style.transform = "translateX(0)";
 
+            area.dataset.suprimirClick = "false";
 
         }, { passive: true });
 
@@ -941,6 +942,7 @@ function inicializarDeslizamientoMovil(contenedor) {
 
                 imagenSiguiente.src = imagenesActuales[indiceDestino];
                 imagenSiguiente.className = "main-product-image swipe-preview-image";
+                imagenSiguiente.onclick = imagenOriginal.onclick;
 
                 imagenSiguiente.style.position = "absolute";
                 imagenSiguiente.style.top = "0";
@@ -988,8 +990,7 @@ function inicializarDeslizamientoMovil(contenedor) {
                 indiceDestino >= 0;
 
             if (movimientoHorizontal) {
-                area.dataset.suprimirClickHasta =
-                    String(Date.now() + 400);
+                area.dataset.suprimirClick = "true";
             }
 
             if (!imagenSiguiente || !deslizar) {
@@ -1144,19 +1145,14 @@ function inicializarDeslizamientoMovil(contenedor) {
         }, { passive: true });
 
         // Evitar abrir el zoom al soltar el dedo después de deslizar
-
         area.addEventListener("click", e => {
 
-            const tiempoBloqueo =
-                Number(area.dataset.suprimirClickHasta || 0);
-
-            if (Date.now() <= tiempoBloqueo) {
+            if (area.dataset.suprimirClick === "true") {
 
                 e.preventDefault();
                 e.stopPropagation();
-                e.stopImmediatePropagation();
 
-                area.dataset.suprimirClickHasta = "0";
+                area.dataset.suprimirClick = "false";
             }
 
         }, true);
