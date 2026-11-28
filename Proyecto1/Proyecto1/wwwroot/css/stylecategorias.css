@@ -1497,12 +1497,3 @@ body.categorias-abiertas {
 
 
 
-@media (max-width: 576px) {
-    /* SUBIR BOTÓN DE FILTROS EN CELULAR */
-    #btnMostrarFiltrosMovil {
-        transform: translateY(-50px) !important;
-    }
-
-}
-
-

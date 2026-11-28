@@ -2630,12 +2630,3 @@ body:has(#contenedorProductos) .container-xxl {
         object-fit: contain !important;
     }
 }
-
-
-@media (max-width: 576px) {
-
-    /* SUBIR UN POCO LAS TARJETAS DE PRODUCTOS */
-    .product-gallery {
-        transform: translateY(-60px) !important;
-    }
-}
