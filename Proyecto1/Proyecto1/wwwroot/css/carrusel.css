@@ -1220,3 +1220,38 @@ body {
 #carruselPromociones .promo-fila-1 {
     margin-bottom: 3px !important;
 }
+
+
+
+/* INDICADORES EN PANTALLAS PEQUEÑAS */
+@media (max-width: 576px) {
+
+    /* Indicadores más delgados */
+    #indicadoresPromociones2 .promo-indicador {
+        height: 5px !important;
+        width: 5px !important;
+        min-width: 5px !important;
+    }
+
+        #indicadoresPromociones2 .promo-indicador.activo {
+            width: 18px !important;
+            min-width: 18px !important;
+            height: 5px !important;
+            border-radius: 5px !important;
+        }
+
+    /* Acercar indicadores a la fila 2 */
+    #indicadoresPromociones2 {
+        padding-top: 0.1px !important;
+    }
+
+    /* SUBIR UN POCO EL CARRUSEL CIRCULAR */
+    #indicadoresPromociones2 {
+        transform: translateY(-3px) !important;
+    }
+
+    /* SUBIR CARRUSEL DE SUBCATEGORÍAS CIRCULARES */
+    #subcategoriasCirculares {
+        transform: translateY(-16px) !important;
+    }
+}
