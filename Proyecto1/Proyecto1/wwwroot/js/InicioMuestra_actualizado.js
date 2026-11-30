@@ -1365,6 +1365,9 @@ function abrirZoomProductoSeleccionado(productoId) {
     abrirZoom(itemZoom);
 }
 
+
+
+
 async function cargarProductos() {
     const contenedor = document.getElementById("contenedorProductos");
     if (!contenedor) return;
@@ -1612,10 +1615,11 @@ async function cargarProductos() {
             contenedor.innerHTML += `
 
                 <div
-                    class="product-gallery"
-                    id="producto-${item.id}"
-                    data-variante-index="${indiceInicial}"
-                >
+    class="product-gallery"
+    id="producto-${item.id}"
+    data-variante-index="${indiceInicial}"
+    onclick="if (!event.target.closest('button, input, label, .thumbnail-container, .indicadores-imagenes, .producto-colores-container, .control-precios, .product-actions, .main-image-container')) abrirZoomProductoSeleccionado(${item.id})"
+>
 
                     <!-- TIPO -->
                     <div class="tipo-equipo-badge">
