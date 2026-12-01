@@ -3643,13 +3643,34 @@ function cambiarCantidadZoom(delta) {
     if (displayZoom) displayZoom.innerText = cantidadActualZoom;
 }
 
-function mostrarToast(mensaje, color = "#ff0094") {
+function mostrarToast(mensaje, color = "#ECFDF3") {
     const toast = document.getElementById("toastMensaje");
     if (toast) {
-        toast.innerText = mensaje;
+        toast.innerHTML = `
+            <span style="
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                width: 24px;
+                height: 24px;
+                border-radius: 50%;
+                background: #07843B;
+                color: #fff;
+                font-weight: bold;
+                font-size: 14px;
+                margin-right: 10px;
+                flex-shrink: 0;
+            ">✓</span>
+            <span style="color: #16803C;">${mensaje}</span>
+        `;
+
         toast.style.background = color;
         toast.style.display = "block";
-        setTimeout(() => { toast.style.display = "none"; }, 2000);
+
+        clearTimeout(toast._timeoutId);
+        toast._timeoutId = setTimeout(() => {
+            toast.style.display = "none";
+        }, 2000);
     }
 }
 
@@ -3941,10 +3962,7 @@ function agregarAlCarritoDirecto(
 
     guardarYActualizarCarrito();
 
-    mostrarToast(
-        "¡Producto añadido al carrito!",
-        "#007bff"
-    );
+    mostrarToast("¡Producto agregado!");
 }
 
 

@@ -2632,20 +2632,6 @@ body:has(#contenedorProductos) .container-xxl {
 }
 
 
-/* ESTILO OUTLINE DEL BOTÓN MOSTRAR FILTROS */
-#btnMostrarFiltrosMovil {
-    background: transparent !important;
-    color: #ff0094 !important;
-    border: 1px solid #ff0094 !important;
-    border-radius: 8px !important;
-    box-shadow: none !important;
-}
-
-    /* EFECTO AL PASAR EL CURSOR */
-    #btnMostrarFiltrosMovil:hover {
-        background: #ff0094 !important;
-        color: white !important;
-    }
 
 
 
