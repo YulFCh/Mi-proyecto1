@@ -72,7 +72,7 @@ namespace Proyecto1.Services
                     try
                     {
                         response = await _httpClient.GetAsync(
-                            "api/health",
+                            "swagger/index.html",
                             HttpCompletionOption.ResponseHeadersRead,
                             cancellationToken
                         );
